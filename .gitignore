@@ -1,0 +1,52 @@
+# dependencies
+node_modules/
+.pnpm-store/
+
+# build output
+dist/
+build/
+.next/
+.turbo/
+.nx/
+
+# env / secrets
+.env
+.env.local
+.env.*.local
+*.pem
+*.key
+# also catch env files nested in subdirs (e.g. base/postiz/.env)
+**/.env
+**/.env.local
+
+# logs
+logs/
+*.log
+npm-debug.log*
+pnpm-debug.log*
+
+# OS
+.DS_Store
+Thumbs.db
+
+# editor
+.vscode/
+.idea/
+*.swp
+
+# kiro local state (keep steering, exclude personal)
+.kiro/cache/
+
+# database (if using local sqlite for dev)
+*.sqlite
+*.db
+
+# coverage
+coverage/
+
+# postiz upstream working tree (we keep its source as a reference,
+# but exclude its own runtime artifacts)
+base/postiz/node_modules/
+base/postiz/**/dist/
+base/postiz/**/.next/
+base/postiz/var/uploads/
